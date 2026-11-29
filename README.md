@@ -1,7 +1,7 @@
 # Hi 👋, I'm Igor Rosiak
 
-🚀 **Full Stack Software Engineer | AI, SaaS & Automation**  
-🇧🇷 Brazil
+🚀 **Full Stack Developer | Next.js · Node.js · TypeScript · Java | AI & LLMs**
+🇧🇷 Florianópolis, Brazil · 🗣️ Portuguese, English, Spanish
 
 I build **scalable products**, **SaaS platforms**, and **high-performance web systems**.  
 I’m deeply focused on **architecture, performance, clean code, and business-driven solutions**.
