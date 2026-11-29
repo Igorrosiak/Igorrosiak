@@ -1,6 +1,6 @@
 # Hi 👋, I'm Igor Rosiak
 
-🚀 **Full Stack Developer | Next.js · Node.js · TypeScript · Java | AI & LLMs**
+🚀 **Full Stack Developer | Next.js · Node.js · TypeScript · Java | AI & LLMs** 
 🇧🇷 Florianópolis, Brazil · 🗣️ Portuguese, English, Spanish
 
 I build **scalable products**, **SaaS platforms**, and **high-performance web systems**.  
