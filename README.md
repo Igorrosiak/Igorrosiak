@@ -1,6 +1,6 @@
 # Hi 👋, I'm Igor Rosiak
 
-🚀 **Fullstack Software Engineer | AI, SaaS & Automation**  
+🚀 **Full Stack Software Engineer | AI, SaaS & Automation**  
 🇧🇷 Brazil
 
 I build **scalable products**, **SaaS platforms**, and **high-performance web systems**.  
